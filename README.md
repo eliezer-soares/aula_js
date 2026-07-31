@@ -1,9 +1,13 @@
-# Calculadora de IMC
+# 🚀 Calculadora de IMC em Python
 
-Projeto desenvolvido para calcular o Índice de Massa Corporal (IMC) de forma simples e rápida utilizando Python.
+Projeto desenvolvido com o objetivo de aprender e praticar a linguagem **Python**, lógica de programação, controle de versão com **Git** e publicação de projetos no **GitHub**.
 
-## 🚀 Como executar
-1. Certifique-se de ter o Python instalado.
-2. No terminal, execute o comando:
+---
+
+## 🛠️ O que fizemos no Terminal (Passo a Passo do Git)
+
+Para criar este projeto do zero, versionar e enviar para a nuvem, utilizamos os seguintes comandos no terminal do VS Code:
+
+1. **Inicializar o Git no projeto local:**
    ```bash
-   python main.py
+   git init
